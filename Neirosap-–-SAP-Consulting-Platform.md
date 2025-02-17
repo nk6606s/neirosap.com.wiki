@@ -10,3 +10,4 @@ Request Talent Form – A simple and user-friendly form where clients can submit
 Responsive Design – The site is mobile-friendly, adapting to different screen sizes using CSS media queries.
 Minimalist UI – Clean and professional design with a focus on usability.
 Fast Performance – Since it's built with plain HTML and CSS, the website loads quickly without heavy dependencies.
+<img width="1687" alt="Screenshot 2025-02-17 at 14 09 45" src="https://github.com/user-attachments/assets/95b8f613-4989-4adb-ab60-933aaa17cf6b" />
